@@ -65,8 +65,8 @@
     <item name="wifi.on">0.75</item>
     <item name="wifi.active">163</item>
     <item name="wifi.scan">72.67</item>
-    <item name="dsp.audio">15</item>
-    <item name="dsp.video">45</item>
+    <item name="audio">15</item>
+    <item name="video">45</item>
     <item name="camera.flashlight">83</item>
     <item name="camera.avg">608</item>
     <item name="gps.on">25</item>
