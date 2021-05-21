@@ -234,6 +234,7 @@ PRODUCT_PACKAGES += \
     FrameworksResTarget \
     NcmTetheringOverlay \
     NfcResCommon \
+    SettingsProviderResCommon \
     SettingsResCommon \
     SystemUIResCommon \
     SystemUIResTarget \
