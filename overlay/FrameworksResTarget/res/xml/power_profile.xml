@@ -5,8 +5,8 @@
 -->
 <device name="Android">
     <item name="none">0</item>
-    <item name="screen.on">114.56</item>
-    <item name="screen.full">136.99</item>
+    <item name="screen.on.display0">114.56</item>
+    <item name="screen.full.display0">136.99</item>
     <array name="cpu.clusters.cores">
         <value>4</value>
         <value>4</value>
