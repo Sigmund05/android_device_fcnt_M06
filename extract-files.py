@@ -68,10 +68,19 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libsnapdragoncolor-manager.so',
     ): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
+    (
+        'vendor/bin/hw/vendor.qti.esepowermanager@1.1-service',
+        'vendor/lib64/android.hardware.secure_element@1.0-impl.so',
+        'vendor/lib64/hw/vendor.qti.esepowermanager@1.1-impl.so',
+        'vendor/lib64/libesepmconfig.so',
+    ): blob_fixup()
+        .binary_regex_replace(b'/dev/nxp-nci', b'/dev/nq-nci\x00'),
     'vendor/bin/init.qti.media.sh': blob_fixup()
         .regex_replace(r'\[ \$build_codename -le "14" \]', 'true'),
     'vendor/bin/qcc-trd': blob_fixup()
         .replace_needed('libgrpc++_unsecure.so', 'libgrpc++_unsecure_prebuilt.so'),
+    'vendor/etc/libnfc-nxp.conf': blob_fixup()
+        .regex_replace('/dev/nxp-nci', '/dev/nq-nci'),
     'vendor/etc/media_codecs_parrot_v0.xml': blob_fixup()
         .regex_replace('.*media_codecs_(google_audio|google_c2|google_telephony|vendor_audio).*\n', ''),
     'vendor/etc/seccomp_policy/c2audio.vendor.ext-arm64.policy': blob_fixup()
