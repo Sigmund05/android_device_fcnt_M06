@@ -7,11 +7,11 @@
     <!-- Height of the status bar in portrait.
          Do not read this dimen directly. Use {@link SystemBarUtils#getStatusBarHeight} instead.
          -->
-    <dimen name="status_bar_height_portrait">38dp</dimen>
+    <dimen name="status_bar_height_portrait">124px</dimen>
 
     <!-- Default radius of the software rounded corners. -->
     <dimen name="rounded_corner_radius">20dp</dimen>
 
     <!-- Default paddings for content around the corners. -->
-    <dimen name="rounded_corner_content_padding">7dp</dimen>
+    <dimen name="rounded_corner_content_padding">16dp</dimen>
 </resources>
