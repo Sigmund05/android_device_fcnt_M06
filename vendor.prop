@@ -68,6 +68,10 @@ persist.vendor.dpm.vndr.idletimer.mode=default
 # DRM
 drm.service.enabled=true
 
+# Fingerprint
+persist.vendor.fingerprint.sensor_location=1080|1128|104
+persist.vendor.fingerprint.type=side
+
 # FM
 vendor.hw.fm.init=0
 
