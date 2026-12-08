@@ -4,6 +4,16 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- NFC Antenna Location API -->
+    <integer name="device_width">75</integer>
+    <integer name="device_height">162</integer>
+    <integer-array name="antenna_x">
+        <item>31</item>
+    </integer-array>
+    <integer-array name="antenna_y">
+        <item>41</item>
+    </integer-array>
+
     <!-- Enable EUICC support for offhost card emulation -->
     <bool name="enable_euicc_support">true</bool>
 </resources>
