@@ -89,6 +89,12 @@ blob_fixups: blob_fixups_user_type = {
         .add_line_if_missing('uname: 1'),
     'vendor/etc/sensors/hals.conf': blob_fixup()
         .regex_replace(r'libledpulsehal\.so\n', ''),
+    'vendor/lib64/camera/components/com.qti.node.thirdpartyalgo.so': blob_fixup()
+        .sig_replace('58 04 80 12 3A 00 80 52 5C 34 80 12', '18 02 80 52 3A 00 80 52 1C 02 80 52')
+        .sig_replace('A8 0E 00 B5', '1F 20 03 D5')
+        .sig_replace('48 03 40 39 68 0B 08 36 88 00 00 D0 08 69 42 F9 08 01 40 B9 1F 05 00 71', 'E8 37 40 F9 08 61 40 B9 1F 09 00 71 96 00 80 52 D6 02 9F 1A BE FF FF 17'),
+    'vendor/lib64/com.qti.feature2.gs.netrani.so': blob_fixup()
+        .sig_replace('FA 03 1F 2A 68 23 40 39', '9A 00 80 52'),
     'vendor/lib64/hw/fingerprint.parrot.so': blob_fixup()
         .binary_regex_replace(b'fingerprint\\.fpc\x00', b'fingerprint\x00\x00\x00\x00\x00'),
     'vendor/lib64/libwvhidl.so': blob_fixup()

@@ -276,15 +276,8 @@ vendor/lib64/camera/components/libdepthmapwrapper.so
 vendor/lib64/camera/components/libdepthmapwrapper_secure.so
 
 # Camera configs
-vendor/etc/camera/beauty/material/face.nv12
-vendor/etc/camera/template/3.mslut
-vendor/etc/camera/template/383BF935-C597-4F6E-80E7-6B47AAF7A04F.1.facemesh
-vendor/etc/camera/template/AAD90D4A-F387-4E9E-B9C5-DA255398CA7E.1.facemesh
-vendor/etc/camera/template/info_new.json
-vendor/etc/camera/BSThdr.cfg
 vendor/etc/camera/CameraHWConfiguration.config
 vendor/etc/camera/SwadCalib.bin
-vendor/etc/camera/ms_face_v2.0.9.model
 vendor/etc/camera/swad.cfg
 vendor/etc/camera/vidhance.lic
 vendor/etc/camera/vidhance_calibration
