@@ -279,7 +279,6 @@ vendor/lib64/camera/components/libdepthmapwrapper_secure.so
 vendor/etc/camera/CameraHWConfiguration.config
 vendor/etc/camera/SwadCalib.bin
 vendor/etc/camera/swad.cfg
-vendor/etc/camera/vidhance.lic
 vendor/etc/camera/vidhance_calibration
 
 # Camera firmware
